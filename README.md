@@ -1,111 +1,111 @@
 # Venkata Varshini Chilukamarri
 
-### Business Analyst · Product Analyst · Product Management
+### Business Analyst · Data Analyst · Technology Consulting
 
-I turn ambiguous business questions into structured analyses, decision-ready recommendations, and usable products. My work combines business strategy, product thinking, financial modeling, experimentation, and applied analytics—with a focus on making every recommendation traceable to evidence.
+I turn ambiguous business problems into documented requirements, SQL-backed analysis, and recommendations that can be traced back to evidence. My projects pair a business question with a stated decision, the assumptions behind it, and the limits of what the data can support.
 
-**MS, Information Systems & Artificial Intelligence** — Robert H. Smith School of Business, University of Maryland  
-**Graduating:** December 2026 · **Based in:** College Park, Maryland
+**M.S. Information Systems and Artificial Intelligence**, Robert H. Smith School of Business, University of Maryland (December 2026)
+Based in College Park, Maryland. Open to relocation across the United States.
 
 [Portfolio](https://varshini-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/venkata-varshini-chilukamarri-62b1782b7/) · [Email](mailto:venkatavarshinic@gmail.com)
 
 ---
 
-## What I bring
+## What I do
 
-- **Business analysis:** frame problems, translate stakeholder needs into requirements, map processes, and build decision-ready business cases.
-- **Product analysis:** define KPIs, evaluate trade-offs, segment users, test assumptions, and connect findings to roadmap decisions.
-- **Decision science:** combine financial models, causal inference, experimentation, predictive modeling, and scenario analysis.
-- **Clear communication:** convert technical work into executive summaries, dashboards, documented assumptions, and actionable recommendations.
-
----
-
-## Featured case studies
-
-### [LedgerGuard — BNPL Risk & Profitability Decision Platform](https://github.com/VenkataVarshiniC/BNPL-project)
-
-**Business question:** How can a BNPL lender improve profitability without sacrificing an unacceptable amount of approval volume?
-
-- Built a decision-support product around **5,000 synthetic customers and 42,000 transactions**.
-- Identified that four merchant categories generated **90.2% of category losses**, with Travel alone accounting for **41.5%**.
-- Compared underwriting strategies and surfaced the commercial constraint: the configured 75% approval-volume floor remained unprofitable.
-- Recommended a break-even policy projected to move the modeled portfolio from a **$141,629 loss to a $7,588 profit**, a **$149,217 improvement**, while clearly reporting the 10.75 percentage-point approval trade-off.
-- Documented assumptions, limitations, risk controls, UAT criteria, product backlog, and sensitivity analysis.
-
-`Product Analytics` · `Profitability Modeling` · `Scenario Analysis` · `SHAP` · `FastAPI` · `Python`
-
-> All LedgerGuard figures are projections from synthetic data, not realized lending outcomes.
-
-### [The AI Adoption Paradox — Enterprise AI ROI Analysis](https://github.com/VenkataVarshiniC/AI-Paradox)
-
-**Business question:** Why do large AI investments fail to translate into measurable enterprise value?
-
-- Designed an end-to-end analytics platform using a synthetic panel of **1,500 companies across 12 industries and three years**.
-- Tested six models and achieved **0.886 test R²** with the selected model.
-- Found that process redesign and executive alignment together explained roughly **58% of modeled ROI variance**, while investment size explained less than 1%.
-- Added SHAP explanations and causal analysis so recommendations could be inspected rather than treated as black-box outputs.
-- Translated findings into capability tiers, scenario tools, and an executive-facing decision interface.
-
-`Business Strategy` · `Causal Inference` · `Predictive Analytics` · `SHAP` · `React` · `FastAPI`
-
-> Findings are based on a synthetic research dataset and should be interpreted as a decision-framework demonstration, not a population estimate.
-
-### [The Trust Gap — Human–AI Decision Risk](https://github.com/VenkataVarshiniC/AI-Human-trust)
-
-**Business question:** What causes people to trust AI outputs, and where does miscalibrated trust create product and governance risk?
-
-- Analyzed **1,000 human–AI interactions** using regression, classification, clustering, SHAP, causal estimation, and Monte Carlo simulation.
-- Found that stated confidence predicted trust more strongly than actual accuracy; **34% of modeled interactions were over-trusted**.
-- Identified source citation as the strongest modeled driver of over-trust and tested the effect across multiple estimators, refutations, and threshold definitions.
-- Converted results into behavioral personas, an Expected Harm Index, and governance priorities for high-stakes use cases.
-- Reported statistical power and limitations to distinguish evidence from overclaiming.
-
-`Product Risk` · `User Behavior` · `Causal Analysis` · `Experimentation` · `Responsible AI`
+| Business analysis | Data analysis | Consulting |
+| --- | --- | --- |
+| Requirements, user stories, acceptance criteria | SQL analysis in PostgreSQL and DuckDB | Structuring ambiguous client questions |
+| Process maps, as-is and to-be workflows | Power BI and Tableau reporting | Market and competitor benchmarking |
+| RAID logs, UAT, requirements traceability | Data quality checks and reconciliation | Scenario modeling and business cases |
 
 ---
 
-## Currently building
+## Featured projects
 
-### [SDIE — Strategic Decision Intelligence Engine](https://github.com/VenkataVarshiniC/SDIE)
+| Project | Role fit | What it shows |
+| --- | --- | --- |
+| [**LedgerGuard**: BNPL risk and profitability](https://github.com/VenkataVarshiniC/BNPL-project) ([live demo](https://frontend-orcin-ten-74.vercel.app/)) | Business Analyst | Full BA paper trail and a decision with a stated cost |
+| [**PULSE**: release investigation](https://github.com/VenkataVarshiniC/pulse-ecosystem-release-forensics) | Data Analyst, Business Analyst | Governed analytics pipeline with explicit evidence rules |
+| [**Transaction Failure Intelligence**](https://github.com/VenkataVarshiniC/transaction-failure-intelligence) | Business Analyst, Data Analyst | Process map, SQL root-cause analysis, recommendations |
+| [**NYC 311 Service Intelligence**](https://github.com/VenkataVarshiniC/NYC-311-Service-Intelligence) | Data Analyst | Real public data, SQL-to-Tableau reconciliation |
 
-A modular decision workspace that connects problem framing, financial modeling, multi-criteria decision analysis, evidence research, recommendation synthesis, and executive-ready outputs. The product is designed around one principle: every recommendation should trace back to a number, weight, assumption, or cited source.
+### LedgerGuard: BNPL risk and profitability (Jul to Sep 2026)
 
-### [PULSE — Ecosystem Release Forensics](https://github.com/VenkataVarshiniC/pulse-ecosystem-release-forensics)
+**Question:** how can a Buy Now, Pay Later lender stop losing money on its book without cutting approvals too far?
 
-An evidence-first product for reconstructing how a software release affects downstream repositories—from adoption and migration friction through remediation and recovery. PULSE uses declarative cases, deterministic collection plans, immutable evidence snapshots, and explicit human review so uncertain findings remain visible instead of being promoted automatically.
+- Compared underwriting policies on a synthetic portfolio of 5,000 customers and 42,000 transactions. A credit-score baseline loses a projected $141,629.
+- Recommended a break-even policy projected at a $7,588 profit, a $149,217 improvement, at a 10.75-point drop in approval rate.
+- Showed that the 75% approval floor cannot be met profitably, which points to risk-based pricing as the next lever.
+- Wrote a PRD with 22 requirements, 15 user stories, 7 epics, and a RAID log, and ran 40 unit tests and 10 UAT checks.
+- Corrected four defects in my first version, including a straw-man baseline and in-sample scoring. Each correction made the headline smaller.
+
+`Python` `scikit-learn` `FastAPI` `React` · All figures are projections on synthetic data.
+
+### PULSE: dependency release investigation (2026)
+
+**Question:** what public evidence shows what happened downstream after a software release, and what stays unknown?
+
+- Collected GitHub and PyPI evidence for 2 release cases across 8 downstream repositories, keeping content hashes and source provenance.
+- Published 40 findings: 38 UNKNOWN, 2 bounded negatives, and 0 positives. Missing evidence is reported, not filled in.
+- Built 30 dbt models on PostgreSQL and replayed 46 metric outputs identically across 2 governed snapshots.
+- Delivered a Power BI report (6 pages, 50 visuals, 35 measures) and a 7-screen FastAPI and React interface.
+- Continuous integration runs the Python test suite on every change.
+
+`Python` `PostgreSQL` `dbt` `Power BI` `FastAPI` `React`
+
+### Transaction Failure Intelligence (2026)
+
+**Question:** where do digital-bank transactions fail, why, and which failures are worth recovering?
+
+- Analyzed 180,000 simulated transactions (a 5.93% failure rate) with 36 SQL business questions, and mapped a 10-stage transaction lifecycle.
+- Found that 21.6% of customers account for 73.6% of failed value, and that Risk ranks 4th by event count but 1st by dollar value.
+- Used observed recovery rates to reclassify one failure reason that the design had marked "monitor manually".
+- Produced 9 prioritized recommendations, each with an owner, effort, and KPI.
+
+`SQL` `DuckDB` `Python` · Simulated data throughout.
+
+### NYC 311 Service Intelligence (2026)
+
+**Question:** when and where do homelessness-related 311 reports occur in New York City, and do the dashboards match the source data?
+
+- Validated 73,130 official 2023 service requests with Python quality checks and 6 SQL analyses, and disclosed 16,414 requests with missing ZIP codes.
+- Matched 128 of 128 comparable measures between the SQL results and the published Tableau workbooks, with differing definitions labeled.
+
+`Python` `DuckDB` `SQL` `Tableau`
 
 ---
 
-## How I approach a problem
+## Other analysis
 
-1. **Frame the decision** — identify the user, objective, constraints, and success criteria.
-2. **Structure the analysis** — break the problem into testable questions and define the required evidence.
-3. **Evaluate trade-offs** — quantify scenarios, risks, sensitivities, and opportunity costs.
-4. **Recommend an action** — communicate what should happen, why, and under which assumptions.
-5. **Make it usable** — package the work as a dashboard, decision tool, documented workflow, or executive narrative.
+- [**The AI Adoption Paradox**](https://github.com/VenkataVarshiniC/AI-Paradox): a synthetic panel of 1,500 companies used to compare six models and explain ROI drivers. Process redesign and executive alignment explain about 58% of modeled ROI variance. Synthetic data, labeled as such.
+- [**The Trust Gap**](https://github.com/VenkataVarshiniC/AI-Human-trust): analysis of a public Kaggle dataset of 1,000 human-AI interactions, covering trust, over-trust, and governance risk.
 
 ---
 
 ## Skills
 
-**Business & product:** Requirements gathering, stakeholder analysis, process mapping, KPI design, business cases, roadmap prioritization, competitive research, Agile delivery  
-**Analytics:** SQL, Python, Excel, Tableau, Power BI, financial modeling, A/B testing, causal inference, predictive modeling, sensitivity analysis  
-**Technical:** PostgreSQL, FastAPI, React, TypeScript, scikit-learn, SHAP, Git/GitHub, Docker, Figma
+**Analysis and reporting:** SQL (PostgreSQL, DuckDB), Python (pandas, scikit-learn), Excel, Power BI, Tableau, dbt
+**Business analysis:** requirements elicitation, user stories, acceptance criteria, process mapping, stakeholder analysis, UAT, RAID logs, business cases
+**Also used:** FastAPI, React, TypeScript, Git and GitHub, Docker
+**From coursework:** A/B testing, Figma
 
 ---
 
-## Education & leadership
+## Experience and education
 
-- **MS, Information Systems & Artificial Intelligence**, University of Maryland — expected December 2026
-- XR Club leadership, University of Maryland
-- First place, XR Hackathon
-- Participant, Deloitte / Maryland Department of Transportation Case Competition
+- **Global Consultant Associate**, ITA Group client engagement, University of Maryland (2026)
+- **Systems Analyst**, Web Traits capstone, University of Maryland (2026)
+- **Impact Consultant and Team Lead**, Impact Consulting Fellowship, University of Maryland (2026)
+- **Teaching Assistant**, Systems Analysis and Business Process Modeling, University of Maryland (2026)
+- **M.S. Information Systems and Artificial Intelligence**, University of Maryland, Robert H. Smith School of Business (December 2026)
+- **B.Tech Information Technology**, Keshav Memorial Institute of Technology (May 2025)
+- XR Club, University of Maryland · First place, XR Hackathon · Participant, Deloitte and Maryland Department of Transportation case competition
 
 ---
 
-## Let’s connect
+## Let's connect
 
-I am exploring **Business Analyst, Product Analyst, and Product Management** opportunities where structured problem-solving, analytical depth, and clear product decisions matter.
+I am looking for Business Analyst, Data Analyst, and Technology Consulting roles where clear requirements, careful analysis, and honest reporting of what the evidence supports matter.
 
-[View my portfolio](https://varshini-dev.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/venkata-varshini-chilukamarri-62b1782b7/) · [Email me](mailto:venkatavarshinic@gmail.com)
-
+[Portfolio](https://varshini-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/venkata-varshini-chilukamarri-62b1782b7/) · [Email](mailto:venkatavarshinic@gmail.com)
